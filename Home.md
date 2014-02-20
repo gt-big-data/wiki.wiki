@@ -11,7 +11,7 @@ Links to interesting datasets
 [[Technologies]]
 Useful information about big data technologies and tools like Hadoop, Cassandra, Mahout, etc
 
-'''[[Projects]]'''
+*[[Projects]]*
 A place to post about the projects you do with the big data.
 
 [[AWS Info]] How to use GT Big data AWS
