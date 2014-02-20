@@ -2,7 +2,7 @@ Here are a few algorithms that exist that can be implemented in Big Data.
 The choice depends on what you are looking for out of the data and what kind of information you have/can use (user privacy).
 
 
-== Types of Algorithms ==
+## Types of Algorithms
 
 **[[Kth nearest neighboor]]** Good for ranked user suggestions || feature extraction 
 
@@ -28,7 +28,7 @@ The data must be all connected together (!)
 Helps create a decision tree around a variable. (http://en.wikipedia.org/wiki/Decision_tree)
 Useful if doing most likely situation (predicting behaviour statistics)
 
-== Collaborative filtering vs. Feature based filtering ==
+## Collaborative filtering vs. Feature based filtering
 
 If you want to recommend movies, you can either go by doing user/user relations and find neighboors and recommend from their : **[[collaborative filtering]]**
 
