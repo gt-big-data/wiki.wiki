@@ -25,7 +25,7 @@ The data must be all connected together (!)
 
 **[[C4.5 Algorithm]]** Improvement (and easier to implement then ID3)
 
-Helps create a decision tree around a variable. (http://en.wikipedia.org/wiki/Decision_tree)
+Helps create a [decision tree](http://en.wikipedia.org/wiki/Decision_tree) around a variable. 
 Useful if doing most likely situation (predicting behaviour statistics)
 
 ## Collaborative filtering vs. Feature based filtering
