@@ -13,6 +13,6 @@ Interesting standalone datasets
 Lots of datasets all in the same place
 * [ ML classification](http://archive.ics.uci.edu/ml/datasets.html)
 * [ AWS datasets ](http://aws.amazon.com/datasets)
-*  Infochimps -- has some smaller datasets]([http://www.infochimps.com/datasets)
+* [ Infochimps -- has some smaller datasets](http://www.infochimps.com/datasets)
 * [ Twitter api for streaming](https://dev.twitter.com/)
 * [ Government data ](http://www.data.gov/)
