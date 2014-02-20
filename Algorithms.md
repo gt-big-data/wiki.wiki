@@ -9,7 +9,7 @@ The choice depends on what you are looking for out of the data and what kind of 
 **[[Clustering]]** There are lots of algorithms for clustering
 [[Clustering]] is trying to organize a set of information into subsets that exhibit the same properties.
 
-One seemingly easy algorithm: **[[k-means clustering]]** [http://www.youtube.com/watch?v=aiJ8II94qck see this visualization for more on k means clustering]
+One seemingly easy algorithm: **[[k-means clustering]]** [see this visualization for more on k means clustering](http://www.youtube.com/watch?v=aiJ8II94qck)
 
 
 
