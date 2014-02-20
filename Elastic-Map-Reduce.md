@@ -22,10 +22,10 @@ Then
 ```ruby -v```
 should be 1.8.7-p374
 
-2. You must fill in ```credentials.json``` for requires several fields.
-*   access_id / private_key are in a credentials.csv file. Either you or Patrick have it. Ask if you can't find it.
-*   key-pair / key-pair-file: create a key-pair file via http://docs.aws.amazon.com/IAM/latest/UserGuide/ManagingUserCerts.html (note: you probably already have openssl if you have linux). You must '''give the pem file to Patrick''' so we can associate it with your user account.
-*   Use "log_uri": "s3://gt-big-data-club/logs",
-*   Use "region": "us-east-1"
+2.  You must fill in ```credentials.json``` for requires several fields.
+..*   access_id / private_key are in a credentials.csv file. Either you or Patrick have it. Ask if you can't find it.
+..*   key-pair / key-pair-file: create a key-pair file via http://docs.aws.amazon.com/IAM/latest/UserGuide/ManagingUserCerts.html (note: you probably already have openssl if you have linux). You must '''give the pem file to Patrick''' so we can associate it with your user account.
+..*   Use "log_uri": "s3://gt-big-data-club/logs",
+..*   Use "region": "us-east-1"
 
-A good way to test out if EMR will work for you is to do this tutorial with Google NGrams. https://aws.amazon.com/articles/5249664154115844
+A good way to test out if EMR will work for you is to do this tutorial with [Google NGrams](https://aws.amazon.com/articles/5249664154115844)
