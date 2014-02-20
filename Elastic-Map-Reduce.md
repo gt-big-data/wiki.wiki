@@ -7,20 +7,14 @@ EMR stands for Elastic MapReduce. We use EMR to run hadoop jobs on large dataset
 It is actually pretty simple to set up. Follow [instructions here](http://docs.aws.amazon.com/ElasticMapReduce/latest/DeveloperGuide/emr-cli-install.html). The following tips are meant to *supplement* the instructions so follow the amazon instructions and go here if you get stuck.
 
 1.  The EMR CLI requires Ruby 1.8.7. This is an old version (current is above 2.0). For easy installation and management of these different versions, you can use Ruby Version Manager. See http://rvm.io/rvm/install
-
-```curl -sSL https://get.rvm.io | bash -s stable```
-
-installs RVM. The following line must also be in your .bashrc to activate rvm
-
-```source ~/.rvm/scripts/rvm```
-
-To install / use ruby 1.8.7 run
-
-```rvm install 1.8.7-p374 && rvm use 1.8.7-p374@emr-cli --create```
-
-Then
-```ruby -v```
-should be 1.8.7-p374
+..```curl -sSL https://get.rvm.io | bash -s stable```
+..installs RVM. The following line must also be in your .bashrc to activate rvm
+..```source ~/.rvm/scripts/rvm```
+..To install / use ruby 1.8.7 run
+..```rvm install 1.8.7-p374 && rvm use 1.8.7-p374@emr-cli --create```
+..Then
+..```ruby -v```
+..should be 1.8.7-p374
 
 2.  You must fill in ```credentials.json``` for requires several fields.
 ..*   access_id / private_key are in a credentials.csv file. Either you or Patrick have it. Ask if you can't find it.
