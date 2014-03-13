@@ -1,5 +1,4 @@
-https://gtbigdata.signin.aws.amazon.com/console
-Log in with your credentials for GT big data here. If you don't have them, ask^^
+[Log in with your credentials for GT big data here](https://gtbigdata.signin.aws.amazon.com/console). If you don't have them, ask^^
 
 ## Using EMR with MRJob
 
@@ -7,6 +6,8 @@ First, install MRJob
 pip install mrjob
 
 Then, [Create a key pair that will let you spin up ec2 instances](http://docs.aws.amazon.com/gettingstarted/latest/wah/getting-started-create-key-pair.html)
+
+
 
 ## Using EMR Command Line Interface
 
