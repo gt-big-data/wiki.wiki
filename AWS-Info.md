@@ -7,6 +7,28 @@ pip install mrjob
 
 Then, [Create a key pair that will let you spin up ec2 instances](http://docs.aws.amazon.com/gettingstarted/latest/wah/getting-started-create-key-pair.html)
 
+```
+runners:
+  emr:
+    aws_access_key_id: << YOUR ACCESS KEY >>>
+    aws_secret_access_key: << YOUR SECRET KEY >>
+    aws_region: us-east-1
+    ec2_key_pair: << The name of the ec2 key pair you created in the previous step (keypair) >>
+    ec2_key_pair_file: << The absolute path + filename of the keypair on your local machine (/home/you/keypair.pem)>>
+    ec2_instance_type: m1.medium
+    num_ec2_instances: 10
+
+    s3_log_uri: s3://gt-big-data-club/logs
+    s3_scratch_uri: s3://gt-big-data-club/tmp/
+
+    # Less important
+    base_tmp_dir: /tmp
+    cmdenv:
+      TZ: America/Chicago
+
+  local:
+    base_tmp_dir: /tmp
+
 
 
 ## Using EMR Command Line Interface
