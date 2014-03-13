@@ -31,6 +31,10 @@ runners:
     base_tmp_dir: /tmp
 ```
 
+Then, to run the job in EMR with input and output from s3, you can do this:
+```
+python <myMRJob.py> -r emr s3://gt-big-data-club/<path/to/myInputFile.txt> --output-dir=s3://gt-big-data-club/<my-output-dir> --no-output
+```
 
 ## Using EMR Command Line Interface
 
