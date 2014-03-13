@@ -7,6 +7,7 @@ pip install mrjob
 
 Then, [Create a key pair that will let you spin up ec2 instances](http://docs.aws.amazon.com/gettingstarted/latest/wah/getting-started-create-key-pair.html)
 
+Next, create a config file for MRJob. Save it as `~/.mrjob.conf`
 ```
 runners:
   emr:
@@ -28,7 +29,7 @@ runners:
 
   local:
     base_tmp_dir: /tmp
-
+```
 
 
 ## Using EMR Command Line Interface
