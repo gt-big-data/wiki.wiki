@@ -3,7 +3,7 @@
 ## Using EMR with MRJob
 
 First, install MRJob
-pip install mrjob
+`pip install mrjob`
 
 Then, [Create a key pair that will let you spin up ec2 instances](http://docs.aws.amazon.com/gettingstarted/latest/wah/getting-started-create-key-pair.html)
 
@@ -35,6 +35,8 @@ Then, to run the job in EMR with input and output from s3, you can do this:
 ```
 python <myMRJob.py> -r emr s3://gt-big-data-club/<path/to/myInputFile.txt> --output-dir=s3://gt-big-data-club/<my-output-dir> --no-output
 ```
+
+The official library for using MRJob is [here](http://mrjob.readthedocs.org/en/latest/)
 
 ## Uploading Data to Amazon S3
 ### Web UI
