@@ -36,6 +36,63 @@ Then, to run the job in EMR with input and output from s3, you can do this:
 python <myMRJob.py> -r emr s3://gt-big-data-club/<path/to/myInputFile.txt> --output-dir=s3://gt-big-data-club/<my-output-dir> --no-output
 ```
 
+## Uploading Data to Amazon S3
+### Web UI
+The easiest way to upload data is from the S3 console.
+
+### Command line: S3CMD
+We can use [s3cmd](http://s3tools.org/s3cmd) to use s3 from the command line.
+
+First install with `sudo apt-get install s3cmd` , or follow directions on their site.
+
+Then, run `s3cmd --configure` and input your AWS access keys.
+
+Here's some sample interaction
+#### Showing all buckets
+```
+patrick@pv--hpm6:~$ s3cmd ls
+2014-01-25 19:36  s3://gt-big-data
+2014-02-12 18:15  s3://gt-big-data-club
+```
+#### List a specific bucket
+```
+patrick@pv--hpm6:~$ s3cmd ls s3://gt-big-data-club/
+                       DIR   s3://gt-big-data-club/logs/
+                       DIR   s3://gt-big-data-club/movie-lens-dir/
+                       DIR   s3://gt-big-data-club/tmp/
+                       DIR   s3://gt-big-data-club/twitter-superbowl/
+```
+
+#### Upload a file to a bucket
+*Note: The / at the end of your bucket name is important!* Without the slash, it will upload to the parent bucket of what you intended with the filename of the bucket you intended.
+```
+patrick@pv--hpm6:~/proj/twitter-superbowl/analysis$ s3cmd put top-ngrams.json s3://gt-big-data-club/twitter-superbowl/
+WARNING: Module python-magic is not available. Guessing MIME types based on file extensions.
+top-ngrams.json -> s3://gt-big-data-club/twitter-superbowl/top-ngrams.json  [1 of 1]
+ 8302786 of 8302786   100% in    0s     9.55 MB/s  done
+```
+
+#### Download a file from a bucket
+ ```
+patrick@pv--hpm6:~/proj/twitter-superbowl/analysis$ s3cmd get s3://gt-big-data-club/twitter-superbowl/top-ngrams.json top-ngrams-from-s3.json
+s3://gt-big-data-club/twitter-superbowl/top-ngrams.json -> top-ngrams-from-s3.json  [1 of 1]
+ 8302786 of 8302786   100% in    1s     5.16 MB/s  done
+```
+
+#### Download from a bucket recursively
+You can use this to download the output from a large MRJob
+```
+patrick@pv--hpm6:~/proj/MovieLens/mrjob$ s3cmd get --recursive s3://gt-big-data-club/movie-lens-dir/out
+s3://gt-big-data-club/movie-lens-dir/out/_SUCCESS -> ./out/_SUCCESS  [1 of 16]
+ 0 of 0     0% in    0s     0.00 B/s  done
+s3://gt-big-data-club/movie-lens-dir/out/part-00000 -> ./out/part-00000  [2 of 16]
+ 25021 of 25021   100% in    0s   106.80 kB/s  done
+...
+s3://gt-big-data-club/movie-lens-dir/out/part-00014 -> ./out/part-00014  [16 of 16]
+ 25882 of 25882   100% in    0s   133.07 kB/s  done
+```
+
+
 ## Using EMR Command Line Interface
 
 EMR stands for Elastic MapReduce. We use EMR to run hadoop jobs on large datasets.
