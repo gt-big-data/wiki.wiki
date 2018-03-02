@@ -2,6 +2,8 @@
 
 ### [[Datasets]]
 
+### [[AWS Info]]
+
 ### [[Algorithms]]
 * [[K Nearest Neighbors]]
 * [[Clustering]]
