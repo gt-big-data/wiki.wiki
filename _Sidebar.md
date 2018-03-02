@@ -5,11 +5,11 @@
 ### [[AWS Info]]
 
 ### [[Algorithms]]
-* [[K Nearest Neighbors]]
-* [[Clustering]]
 * [[A priori]]
-* [[PageRank]]
+* [[Clustering]]
 * [[C4.5 Algorithm]]
+* [[K Nearest Neighbors]]
+* [[PageRank]]
 
 ### [[Projects]]
 * [[Current Events: Twitter]]
