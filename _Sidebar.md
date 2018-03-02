@@ -1,3 +1,7 @@
+## [Home]]
+
+## [[Datasets]]
+
 ## [[Algorithms]]
 * [[K Nearest Neighbors]]
 * [[Clustering]]
