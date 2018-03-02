@@ -1,3 +1,3 @@
 # Projects
-1. Something
+1. [Current Events: Twitter](https://github.com/gt-big-data/wiki/wiki/Current-Events:-Twitter)
 2. Something else
