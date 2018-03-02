@@ -4,7 +4,7 @@ The choice depends on what you are looking for out of the data and what kind of 
 
 ## Types of Algorithms
 
-**[[Kth nearest neighboor]]** Good for ranked user suggestions || feature extraction 
+**[[K Nearest Neighbors]]** Good for ranked user suggestions || feature extraction 
 
 **[[Clustering]]** There are lots of algorithms for clustering
 [[Clustering]] is trying to organize a set of information into subsets that exhibit the same properties.
