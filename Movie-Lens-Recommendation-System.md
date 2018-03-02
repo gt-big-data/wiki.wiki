@@ -16,4 +16,4 @@ And once they've entered the movies they've seen (like 50), they get suggestions
 Also, making the GUI for how to display what movies they might have seen at first can be an interesting problem (decision tree building)
 
 ## Code
-[https://github.com/gt-big-data No code exists yet]
+[https://github.com/gt-big-data/movie-lens]
