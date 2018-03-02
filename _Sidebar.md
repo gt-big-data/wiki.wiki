@@ -24,5 +24,6 @@
 * [[Cassandra]]
 * [[Mahout]]
 * [[Elastic Search]]
+* [[Elastic Map Reduce]]
 * [[Tableau]]
 * [[NLTK]]
