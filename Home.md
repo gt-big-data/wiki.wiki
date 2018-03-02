@@ -10,4 +10,4 @@ This is the combined source of knowledge for the big data club at Georgia Tech.
 
 *[[Projects]]*: A place to post about the projects you do with the big data.
 
-[[AWS Info]] How to use GT Big data AWS
+[[AWS Info]]: How to use GT Big data AWS
