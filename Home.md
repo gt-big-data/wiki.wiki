@@ -3,7 +3,7 @@ This is the combined source of knowledge for the big data club at Georgia Tech.
 [A good presentation on what big data is and why it's useful.](http://www.slideshare.net/larsga/introduction-to-big-datamachine-learning)
 
 ## [[Algorithms]]
-Articles about useful algorithms for big data
+Articles about useful algorithms for Big Data
 
 ## [[Datasets]]
 Links to interesting datasets
