@@ -1,5 +1,5 @@
 ## Wat is EMR
-EMR stands for Elastic MapReduce. We use EMR to run hadoop jobs on large datasets. EMR spins up a cluster of Amazon instances that executes the job, then terminates. It is a cheap way to work with big data. 
+EMR stands for Elastic MapReduce. We use EMR to run Hadoop jobs on large datasets. EMR spins up a cluster of Amazon instances that executes the job, then terminates. It is a cheap way to work with big data. 
 
 ## Setting up EMR Command Line Interface
 **If you can do the steps below, you can also try it from the browser. The nice part about CLI is you can do interactive jobs more easily which means you don't have to set up local [[Hadoop]] to test**
