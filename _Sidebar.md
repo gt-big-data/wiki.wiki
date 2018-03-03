@@ -4,8 +4,9 @@
 
 ### [[Algorithms]]
 * [[A priori]]
-* [[Clustering]]
 * [[C4.5 Algorithm]]
+* [[Clustering]]
+* [[Collaborative Filtering]]
 * [[K Nearest Neighbors]]
 * [[PageRank]]
 
