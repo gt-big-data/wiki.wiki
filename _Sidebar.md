@@ -1,7 +1,5 @@
 ### [[Home]]
 
-### [[Datasets]]
-
 ### [[AWS Info]]
 
 ### [[Algorithms]]
@@ -10,6 +8,8 @@
 * [[C4.5 Algorithm]]
 * [[K Nearest Neighbors]]
 * [[PageRank]]
+
+### [[Datasets]]
 
 ### [[Projects]]
 * [[Current Events: Twitter]]
