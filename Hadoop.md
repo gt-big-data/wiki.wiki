@@ -1,4 +1,4 @@
-Hadoop is an [Apache](http://hadoop.apache.org/)  project, and is based off of the original [google map reduce paper](http://static.googleusercontent.com/media/research.google.com/en/us/archive/mapreduce-osdi04.pdf).
+Hadoop is an [Apache](http://hadoop.apache.org/)  project, and is based off of the original [Google map reduce paper](http://static.googleusercontent.com/media/research.google.com/en/us/archive/mapreduce-osdi04.pdf).
 
 ## Setup (locally -- Use [[Elastic Map Reduce]] for a cluster!)
 ### Manually
