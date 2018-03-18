@@ -17,9 +17,12 @@ One seemingly easy algorithm: **[[k-means clustering]]** [see this visualization
 
 
 
-**[[PageRank]]** Finding critical nodes in a graph
+**[[PageRank]]** Finding critical nodes in a graph, famously used by Google
+
 Useful for Wikipedia indexing project for instance
+
 Works by creating a graph and generating random walks in the connections.
+
 The data must be all connected together (!)
 
 
