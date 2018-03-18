@@ -33,8 +33,8 @@ Useful if doing most likely situation (predicting behaviour statistics)
 
 ## Collaborative filtering vs. Feature based filtering
 
-If you want to recommend movies, you can either go by doing user/user relations and find neighboors and recommend from their : **[[collaborative filtering]]**
+If you want to recommend movies, you can either go by doing user/user relations, find neighbors, and recommend based on neighbors' histories: **[[collaborative filtering]]**
 
-The other way is to find information about the movie : actors, type of movie, director and create an algorithm to map these features in numbers recommend movies from there : **[[feature based filtering]]** 
+The other way is to find information about the movie: actors, type of movie, or director, and create an algorithm to map these features in numbers to recommend movies from there: **[[feature based filtering]]** 
 
 This is applicable to a number of algorithms.
