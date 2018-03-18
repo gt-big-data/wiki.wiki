@@ -17,24 +17,18 @@ One seemingly easy algorithm: **[[k-means clustering]]** [see this visualization
 
 
 
-**[[PageRank]]** Finding critical nodes in a graph, famously used by Google
-
-Useful for Wikipedia indexing project for instance
-
-Works by creating a graph and generating random walks in the connections.
-
-The data must be all connected together (!)
+**[[PageRank]]**: Finding critical nodes in a graph, famously used by Google
+* Useful for Wikipedia indexing project for instance
+* Works by creating a graph and generating random walks in the connections.
+* The data must be all connected together (!)
 
 
 **[[C4.5 Algorithm]]** Improvement (and easier to implement then ID3)
-
-Helps create a [decision tree](http://en.wikipedia.org/wiki/Decision_tree) around a variable. 
-Useful if doing most likely situation (predicting behaviour statistics)
+* Helps create a [decision tree](http://en.wikipedia.org/wiki/Decision_tree) around a variable. 
+* Useful if doing most likely situation (predicting behaviour statistics)
 
 ## Collaborative filtering vs. Feature based filtering
-
-If you want to recommend movies, you can either go by doing user/user relations, find neighbors, and recommend based on neighbors' histories: **[[collaborative filtering]]**
-
-The other way is to find information about the movie: actors, type of movie, or director, and create an algorithm to map these features in numbers to recommend movies from there: **[[feature based filtering]]** 
+* If you want to recommend movies, you can either go by doing user/user relations, find neighbors, and recommend based on neighbors' histories: **[[collaborative filtering]]**
+* The other way is to find information about the movie: actors, type of movie, or director, and create an algorithm to map these features in numbers to recommend movies from there: **[[feature based filtering]]** 
 
 This is applicable to a number of algorithms.
