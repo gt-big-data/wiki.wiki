@@ -9,7 +9,7 @@ If this were accomplished, TrollBot would be programmed to respond to poor onlin
 
 ----
 
-'''Some resources to get started:'''
+### Resources to get Started
 
 1) Amazon Article demonstrating use of Hive on Google NGram dataset: http://aws.amazon.com/articles/5249664154115844
 
