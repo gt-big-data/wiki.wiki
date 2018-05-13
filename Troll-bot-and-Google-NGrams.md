@@ -1,11 +1,11 @@
-This program would use Google NGrams (http://aws.amazon.com/datasets/8172056142375670) and another similarly structured dataset made up  of insults, down-voted comments on reddit, and possibly four chan comments.
+This program would use Google NGrams (http://aws.amazon.com/datasets/8172056142375670) and another similarly structured dataset made up of insults, down-voted comments on Reddit, and possibly 4chan comments.
 We would harness the power of Ngrams to generate:
 
-•in the case of Google Books: short hopefully coherent stories
+* In the case of Google Books: short hopefully coherent stories
 
-•in the case of rude comments: even ruder, more offensive comments
+* In the case of rude comments: even ruder, more offensive comments
 
-If this were accomplished, TrollBot would be programmed to respond to poor online comments, probably just on youtube, with it's own ngram-generated sentences.
+If this were accomplished, TrollBot would be programmed to respond to poor online comments, probably just on YouTube, with it's own ngram-generated sentences.
 
 ----
 
