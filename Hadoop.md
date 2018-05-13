@@ -8,6 +8,9 @@ Note they go through installing Java in a kind of sketchy way. You can install j
 
 This install should work OK on Mac too (haven't tried it)
 
+### Raspberry Pi
+Here is a [tutorial](http://www.widriksson.com/raspberry-pi-hadoop-cluster/) for installing Hadoop onto a Raspberry Pi cluster.
+
 ### Automatically
 You can also try [Cloudera](http://www.cloudera.com/content/support/en/downloads/download-components/download-products.html). You can try their instructions.
 
