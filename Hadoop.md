@@ -8,11 +8,11 @@ Note they go through installing Java in a kind of sketchy way. You can install j
 
 This install should work OK on Mac too (haven't tried it)
 
-### Raspberry Pi
-Here is a [tutorial](http://www.widriksson.com/raspberry-pi-hadoop-cluster/) for installing Hadoop onto a Raspberry Pi cluster.
-
 ### Automatically
 You can also try [Cloudera](http://www.cloudera.com/content/support/en/downloads/download-components/download-products.html). You can try their instructions.
+
+### Raspberry Pi
+Here is a [tutorial](http://www.widriksson.com/raspberry-pi-hadoop-cluster/) for installing Hadoop onto a Raspberry Pi cluster.
 
 ## Hadoop distributed file system (HDFS)
 HDFS manages a filesystem accross the hadoop cluster. It handles node failures and replication automatically. HDFS is implemented with a master-slave architecture. A main node, the name node, stores metadata about files in HDFS, and data nodes actually store them.
