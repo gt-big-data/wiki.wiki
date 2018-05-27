@@ -15,3 +15,4 @@ Lots of datasets all in the same place
 * [AWS Datasets](https://registry.opendata.aws/)
 * [Twitter API for streaming](https://dev.twitter.com/)
 * [Government data](http://www.data.gov/)
+* [Health Data](https://www.healthdata.gov/)
