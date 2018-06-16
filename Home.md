@@ -2,9 +2,6 @@ This is the combined trove of knowledge for the Big Data Club at Georgia Tech.
 
 [A good presentation on what big data is and why it's useful.](http://www.slideshare.net/larsga/introduction-to-big-datamachine-learning)
 
-## [[Gitting Started]]
-Tutorial on getting started with collaboration using Git
-
 ## [[Algorithms]]
 Articles about useful algorithms for Big Data
 
