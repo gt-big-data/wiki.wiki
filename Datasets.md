@@ -16,3 +16,4 @@ Lots of datasets all in the same place
 * [Twitter API for streaming](https://dev.twitter.com/)
 * [Government data](http://www.data.gov/)
 * [Health Data](https://www.healthdata.gov/)
+* [Stanford Snap](http://snap.stanford.edu/data/)
